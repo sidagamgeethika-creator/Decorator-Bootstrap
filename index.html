@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<style>
+  .nav-link:hover {
+    color: orange;
+  }
+  
+  .stats-number {
+    color: #ff873e;
+    font-size: 50px;
+    font-weight: bold;
+  }
+  .stats-text {
+    color: black;
+    letter-spacing: 1px;
+  }
+  .carousel-item img {
+    height: 900px;
+  }
+  @media (max-width:576px) {
+    .carousel-item img {
+      height: 250px
+    }
+    .brand-img {
+        width: 85px;
+        height: 85px;
+    }
+
+  }
+  .col:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.12);
+    border-color: transparent;
+  }
+
+  .hero-cards {
+    background-color: #fff8f0;
+    background-image: radial-gradient(#d8cfc5 1px, transparent 1px);
+    background-size: 25px 25px;
+  }
+
+  .hero-card {
+    background-color: #f9e9cf;
+    min-height: 200px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    width: 75%;
+  }
+
+  .hero-card img {
+    max-height: 300px;
+    object-fit: contain;
+    width: 70%;
+  }
+
+  .footer {
+    background-color: #1e293b;
+  }
+
+  .orange {
+    color: #ff783f;
+  }
+
+  .social {
+    background-color: #ff783f;
+    color: white;
+  }
+  .footer a:hover {
+    color: #ff783f !important ;
+    transform: translateX(6px);
+  }
+  .links li:hover {
+    color: #ff783f !important ;
+    transform: translateX(6px);
+  }
+</style>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-light sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand " href="#"><span style="color: orange;font-weight: bold;">MAHA DECORATORS</span> <br />&
+        Event Mangement</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ">
+          <li class="nav-item ">
+            <a class="nav-link " href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ">Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+      <div class="brand-img justify-content-center align-items-center p-4">
+
+            <img src="download (12).png" class="img-fluid w-75" alt="Exclusive Features">
+
+          </div>
+
+    </div>
+
+  </nav>
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://i.etsystatic.com/61342021/r/il/681d80/7131467403/il_680x540.7131467403_64fk.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item h-50">
+        <img
+          src="https://5.imimg.com/data5/SELLER/Default/2022/11/UY/JX/DA/126289381/wedding-stage-decoration-service.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item h-50">
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/032/935/415/large_2x/celebration-backdrop-with-balloons-decorations-and-stage-free-photo.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+    </div>
+  </div>
+  <div class="container py-4">
+    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 row-cols-lg-4 row text-center ">
+      <div class="col">
+        <h1 class="stats-number">500+</h1>
+        <p class="stats-text">Happy Customers</p>
+      </div>
+      <div class="col">
+        <h1 class="stats-number">10L+</h1>
+        <p class="stats-text">Per Year Events Value</p>
+      </div>
+      <div class="col">
+        <h1 class="stats-number">1000+</h1>
+        <p class="stats-text">Events Completed</p>
+      </div>
+      <div class="col">
+        <h1 class="stats-number">5+</h1>
+        <p class="stats-text">Years Experience</p>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid py-5 bg-light">
+    <div class="container   px-5 bg-light">
+      <div class="row p-5 text-center">
+        <h2 class="fw-bold fs-1 "> What we do at Maha Decors</h2>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 ">
+        <div class="col ">
+          <div class="card p-5 h-100  text-center rounded-4">
+            <img src="download (1).png" class="card-img-top w-50 mx-auto" alt="img1">
+            <div class="card-body">
+              <h5 class="card-title ">Wedding Decorations</h5>
+              <p class="card-text">Create magical wedding experience with our comprehensive decoration serivies.From
+                mandap to reception, we handle every detail</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-5 text-center rounded-4">
+            <img src="download (2).png" class="card-img-top w-50 mx-auto" alt="img2">
+            <div class="card-body">
+              <h5 class="card-title">Corporate Events</h5>
+              <p class="card-text">Professional corporate event management for conferences, launches, and business
+                celebrations that impress</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-5 text-center rounded-4">
+            <img src="download.png" class="card-img-top w-50 mx-auto" alt="img3">
+            <div class="card-body">
+              <h5 class="card-title">Birthday Parties</h5>
+              <p class="card-text">Themed birthday celebrations that create lasting memories. Custom decorations for all
+                ages and preferences.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-5 text-center rounded-4">
+            <img src="download (3).png" class="card-img-top w-50 mx-auto" alt="img 4">
+            <div class="card-body">
+              <h5 class="card-title">Anniversary Celebrations</h5>
+              <p class="card-text">Romantic and elegant anniversary setups with personalized touches that celebrate your
+                love story.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-5 text-center rounded-4">
+            <img src="download (4).png" class="card-img-top w-50 mx-auto" alt="img 5">
+            <div class="card-body">
+              <h5 class="card-title">Stage Decoration</h5>
+              <p class="card-text">Professional stage setups for cultural events, performances, and special occasions
+                with complete coordination.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 text-center rounded-4">
+            <img src="download (5).png" class="card-img-top w-50 mx-auto" alt="img6">
+            <div class="card-body">
+              <h5 class="card-title">DJ Celebrations</h5>
+              <p class="card-text">Get the party pumping with energetic DJ beats, dazzling lights, and unforgettable
+                dance floor moments for all your events.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 text-center rounded-4">
+            <img src="download (6).png" class="card-img-top w-50 mx-auto" alt="img7">
+            <div class="card-body">
+              <h5 class="card-title">Naming Ceremony</h5>
+              <p class="card-text">Celebrate your little one’s arrival with elegant décor, traditional rituals, and a
+                warm, welcoming atmosphere for family and friends.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 text-center rounded-4">
+            <img src="download (7).png" class="card-img-top w-50 mx-auto" alt="img8">
+            <div class="card-body">
+              <h5 class="card-title">Opening Ceremony</h5>
+              <p class="card-text">Mark the start of your new venture with grand floral arrangements, ribbon-cutting
+                setups, and festive décor to impress every guest.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card p-3 h-100 text-center rounded-4">
+            <img src="download (8).png" class="card-img-top w-50 mx-auto" alt="img9">
+            <div class="card-body">
+              <h5 class="card-title">Baby Shower</h5>
+              <p class="card-text">Create a joyful celebration for the mom-to-be with themed decorations, playful
+                setups, and heartfelt moments to cherish forever.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <div class="container-fluid mt-4 px-3 mb-5">
+    <div class="row py-5 text-center">
+      <h2 class="fw-bold fs-1">
+        Exclusive features that help you celebrate more
+      </h2>
+    </div>
+
+
+    <div class="container rounded-4 py-2">
+
+      <div class="hero-cards rounded-4 px-5 py-5 ">
+
+        <div class="row align-items-center g-5">
+
+
+          <div class="col-12 col-lg-6">
+
+            <h4 class="fw-semibold fs-3 text-dark">
+              Beautiful Décor That Makes Every Celebration Bigger and Better
+            </h4>
+
+            <p class="text-secondary fs-5  mt-4">
+              Elevate every celebration with stunning decorations,
+              seamless event management, and smooth vendor
+              coordination. Our all-in-one approach lets you upsell
+              30% more services during planning—without juggling
+              multiple vendors.
+            </p>
+            <ul class="list-unstyled mt-4">
+              <li class="mb-3 text-dark"> 👉 Complete, customizable decoration packages </li>
+              <li class="mb-3 text-dark"> 👉 Effortless vendor coordination </li>
+              <li class="mb-3 text-dark"> 👉 Real-time event updates at your fingertips </li>
+              <li class="mb-3 text-dark"> 👉 Automated setup & flawless execution </li>
+              <li class="mb-3 text-dark"> 👉 Smart client reminders to keep everything on track</li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-6 align-items-center ps-lg-5">
+            <div class="hero-card rounded-4 d-flex justify-content-center align-items-center p-4">
+              <img src="download (9).png" class="img-fluid w-75" alt="Exclusive Features">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <div class="container rounded-4 py-2">
+
+    <div class="hero-cards rounded-4 px-5 py-5 mb-5 ">
+
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6 align-items-center ps-lg-5">
+
+          <div class="hero-card rounded-4 d-flex justify-content-center align-items-center p-4">
+
+            <img src="download (11).png" class="img-fluid w-75" alt="Exclusive Features">
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-lg-6">
+
+          <h4 class="fw-semibold fs-3 text-dark">
+            Build celebration authority with premium branding
+          </h4>
+
+          <p class="text-secondary fs-5  mt-4">
+            Establish your events with premium decoration services that reflect your unique style and create
+            Instagram-worthy celebrations that guests will remember forever.
+          </p>
+
+          <ul class="list-unstyled mt-4">
+
+            <li class="mb-3 text-dark">
+              👉 Establish strong event identity with custom-themed decorations
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Fully customizable decoration designs to match your vision
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Reach wider audiences with shareable, photogenic setups
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Professional photography coordination
+            </li>
+          </ul>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </div>
+  <div class="container rounded-4 py-2">
+    <div class="hero-cards rounded-4 px-5 py-5  mb-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6">
+
+          <h4 class="fw-semibold fs-3 text-dark">
+            Launch events that celebrate while you relax
+          </h4>
+
+          <p class="text-secondary fs-5  mt-4">
+            Establish your events with premium decoration services that reflect your unique style and create
+            Instagram-worthy celebrations that guests will remember forever.
+          </p>
+          <ul class="list-unstyled mt-4">
+
+            <li class="mb-3 text-dark">
+              👉 Establish strong event identity with custom-themed decorations
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Fully customizable decoration designs to match your vision
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Reach wider audiences with shareable, photogenic setups
+            </li>
+
+            <li class="mb-3 text-dark">
+              👉 Professional photography coordination
+            </li>
+          </ul>
+
+        </div>
+        <div class="col-12 col-lg-6 align-items-center ps-lg-5">
+
+          <div class="hero-card rounded-4 d-flex justify-content-center align-items-center p-4">
+
+            <img src="download (10).png" class="img-fluid w-75" alt="Exclusive Features">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  </div>
+  <footer class="footer text-white  py-5">
+
+    <div class="container px-5">
+
+      <div class="row g-4">
+
+       
+        <div class="col-lg-4 col-md-6">
+
+          <h2 class="orange fw-semibold fs-2">
+            Maha Decorators
+          </h2>
+
+          <h4 class="orange fw-semibold fs-4">
+            & Events Management
+          </h4>
+
+          <p class="mt-4 fs-6">
+            Creating unforgettable moments with exceptional event
+            decoration and management services since 2020.
+            Over 1000+ successful events and 500+ happy clients.
+          </p>
+
+          <div class="d-flex gap-3 mt-4">
+
+            <a href="#" class="social px-2 py-1 fs-5 rounded-3">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="#" class="social px-2 py-1 fs-5 rounded-3">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#" class="social px-2 py-1 fs-5 rounded-3">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+          </div>
+
+        </div>
+        <div class="col-lg-2 col-md-6">
+
+          <h3 class="orange fs-3 fw-semibold">
+            Services
+          </h3>
+       <div class="links">
+          <ul class="ps-3 lh-lg mb-0">
+
+            <li>Wedding Decoration</li>
+            <li>Corporate Events</li>
+            <li>Birthday Parties</li>
+            <li>Anniversary Celebrations</li>
+            <li>DJ Celebrations</li>
+            <li>All Type of Decorations</li>
+          </ul>
+        </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h3 class="orange fs-3 fw-semibold"> Company</h3>
+          <ul class="ps-3 lh-lg mb-0">
+            <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Services</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+
+          <h3 class="orange fs-3 fw-semibold">
+            Contact Info
+          </h3>
+
+          <p class="mt-2">
+            +91 7569000486
+          </p>
+
+          <p class="mt-2">
+            mahadecorators@gmail.com
+          </p>
+
+          <p class="mt-2">
+            #825 Shri Ganesh Galli<br>
+            narasapuram,521151
+          </p>
+
+          <p class="mt-2">
+            Mon-Sun: 10AM-7PM
+          </p>
+        </div>
+      </div>
+      <div class="border-top border-secondary mt-3 pt-2">
+       <p class="text-center mb-0"> © 2025 Maha Decorators & Events Management ✨  Styled with Decorations, Lights & Dj Celebrations 💗 </p>
+      </div>
+    </div>
+ </footer>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
